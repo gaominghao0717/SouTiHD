@@ -1,0 +1,10 @@
+build/
+*.apk
+*.ipa
+*.keystore
+*.jks
+DerivedData/
+.DS_Store
+*.iml
+.gradle/
+local.properties
